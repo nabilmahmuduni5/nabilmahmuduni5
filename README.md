@@ -1,4 +1,7 @@
-## Hi there 👋
+### 📜 Certifications & Learning
+
+* **Introduction to Generative AI** (Powered by Google Cloud) – Simplilearn | *Issued Aug 2026*[cite: 2]
+* **Introduction to Artificial Intelligence** – Simplilearn | *Issued Aug 2026*[cite: 1]
 
 <!--
 **nabilmahmuduni5/nabilmahmuduni5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
