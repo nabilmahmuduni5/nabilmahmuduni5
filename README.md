@@ -1,8 +1,10 @@
 ### 📜 Certifications & Learning
 
-* **Introduction to Generative AI** (Powered by Google Cloud) – Simplilearn | *Issued Aug 2026*[cite: 2]
-* **Introduction to Artificial Intelligence** – Simplilearn | *Issued Aug 2026*[cite: 1]
-
+- **Introduction to Generative AI** (Powered by Google Cloud) – Simplilearn | *Issued Aug 2026* — [View Certificate](./Generetive%20AI.pdf)
+- **Introduction to Artificial Intelligence** – Simplilearn | *Issued Aug 2026* — [View Certificate](./Artificial%20Intelligence.pdf)
+- **National Robotics Championship** — [View Certificate](./National%20Robotics%20Championship.pdf)
+- **NSU RoboFest** — [View Certificate](./NSU%20RoboFest.pdf)
+- **Project SRIJON** — [View Certificate](./Project%20SRIJON.pdf)
 <!--
 **nabilmahmuduni5/nabilmahmuduni5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
