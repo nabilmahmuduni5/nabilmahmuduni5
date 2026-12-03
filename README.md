@@ -125,8 +125,8 @@ My current academic research explores:
 ## 📫 Connect With Me
 
 - **GitHub:** [@nabilmahmuduni5](https://github.com/nabilmahmuduni5)
-- **Facebook:** [My Profile](https://www.facebook.com/safran.nabil.90)
-- **Instagram:** [@\_*mahmudnabil*](https://www.instagram.com/__mahmudnabil_/)
+- **Facebook:** 
+- **Instagram:** 
 
 ---
 
