@@ -118,9 +118,6 @@ My current academic research explores:
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=nabilmahmuduni5&show_icons=true&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api?username=nabilmahmuduni5\&show_icons=true\&hide_border=true\&theme=default)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nabilmahmuduni5&layout=compact&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=nabilmahmuduni5\&layout=compact\&hide_border=true\&theme=default)" height="165" /> \</p>
-
----
 
 ## 📫 Connect With Me
 
