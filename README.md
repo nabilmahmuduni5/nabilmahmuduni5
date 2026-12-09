@@ -116,9 +116,6 @@ My current academic research explores:
 
 ---
 
-## 📊 GitHub Statistics
-
-
 ## 📫 Connect With Me
 
 - **GitHub:** [@nabilmahmuduni5](https://github.com/nabilmahmuduni5)
