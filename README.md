@@ -101,7 +101,7 @@ My current academic research explores:
 
 | Certification                                           | Organization | Certificate                                                                                                             |
 | ------------------------------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------- |
-| Introduction to Generative AI (Powered by Google Cloud) | Simplilearn  | [View Certificate](https://github.com/nabilmahmuduni5/nabilmahmuduni5/blob/main/Generetive%20AI.pdf)                    |
+| Introduction to Generative AI (Powered by Google Cloud) | Google Cloud  | [View Certificate](https://github.com/nabilmahmuduni5/nabilmahmuduni5/blob/main/Generetive%20AI.pdf)                    |
 | Introduction to Artificial Intelligence                 | Simplilearn  | [View Certificate](https://github.com/nabilmahmuduni5/nabilmahmuduni5/blob/main/Artificial%20Intelligence.pdf)          |
 | National Robotics Championship                          | —            | [View Certificate](https://github.com/nabilmahmuduni5/nabilmahmuduni5/blob/main/National%20Robotics%20Championship.pdf) |
 | NSU RoboFest                                            | —            | [View Certificate](https://github.com/nabilmahmuduni5/nabilmahmuduni5/blob/main/NSU%20RoboFest.pdf)                     |
